@@ -1,0 +1,21 @@
+{
+  "project": "Além dos Dias Difíceis",
+  "expansion": "Final",
+  "stage": 4,
+  "version": "0.4.0",
+  "name": "Integração e Polimento",
+  "requires": [
+    "Etapa 1",
+    "Etapa 2",
+    "Etapa 3",
+    "Parte 5"
+  ],
+  "features": [
+    "expansion-hub",
+    "ambient-layer",
+    "save-migration",
+    "accessibility",
+    "mobile-performance",
+    "service-worker-final"
+  ]
+}

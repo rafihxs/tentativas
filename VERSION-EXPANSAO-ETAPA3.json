@@ -1,0 +1,14 @@
+{
+  "project": "Além dos Dias Difíceis",
+  "expansion": "Final",
+  "stage": 3,
+  "version": "0.3.0",
+  "content": [
+    "chapter8",
+    "endings",
+    "credits",
+    "memory-album",
+    "final-achievements",
+    "final-minigames"
+  ]
+}

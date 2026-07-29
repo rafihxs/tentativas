@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no" />
+  <meta name="theme-color" content="#171a2f" />
+  <meta name="description" content="Além dos Dias Difíceis — um jogo feito com carinho para Gaby." />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/menu.css" />
+  <link rel="stylesheet" href="css/hud.css" />
+  <link rel="stylesheet" href="css/dialogue.css" />
+  <link rel="stylesheet" href="css/mobile.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/journal.css" />
+  <link rel="stylesheet" href="css/minigames.css" />
+  <link rel="stylesheet" href="css/expansion.css" />
+  <link rel="stylesheet" href="css/maps-expansion.css" />
+  <link rel="stylesheet" href="css/final-expansion.css" />
+  <link rel="stylesheet" href="css/polish.css" />
+  <title>Além dos Dias Difíceis</title>
+</head>
+<body>
+  <main id="app" aria-label="Jogo Além dos Dias Difíceis">
+    <canvas id="game" width="960" height="540" aria-label="Área do jogo"></canvas>
+    <section id="menu" class="screen active">
+      <div class="panel hero">
+        <span class="eyebrow">Uma pequena aventura feita com carinho</span>
+        <h1>Além dos Dias Difíceis</h1>
+        <p>Para Gaby — até nos dias pesados, você não precisa caminhar sozinha.</p>
+        <div class="menu-actions">
+          <button id="newGame">Começar</button>
+          <button id="continueGame" class="secondary">Continuar</button>
+          <button id="openSettings" class="ghost">Configurações</button>
+        </div>
+        <small>Teclado: WASD/setas · Interagir: E/Enter · Bolsa/diário: I ou Q · Pausa: Esc</small>
+      </div>
+    </section>
+    <section id="settings" class="screen" aria-hidden="true">
+      <div class="panel settings-panel">
+        <h2>Configurações</h2>
+        <label>Volume <input id="volume" type="range" min="0" max="1" step="0.05" /></label>
+        <label><input id="reducedMotion" type="checkbox" /> Reduzir animações</label>
+        <label><input id="vibration" type="checkbox" /> Vibração no celular</label>
+        <button id="closeSettings">Voltar</button>
+      </div>
+    </section>
+    <section id="pause" class="screen" aria-hidden="true">
+      <div class="panel compact"><h2>Pausado</h2><button id="resume">Continuar</button><button id="saveNow" class="secondary">Salvar agora</button><button id="backToMenu" class="ghost">Menu principal</button></div>
+    </section>
+    <div id="hud" class="hidden">
+      <div class="hud-card"><strong id="locationName">Casa</strong><span id="objective">Explore o quarto.</span></div>
+      <div class="hud-card small"><span>💛</span><span id="affection">0</span></div>
+    </div>
+    <div id="dialogue" class="dialogue hidden" role="dialog" aria-live="polite">
+      <div id="portrait" class="portrait">🐱</div>
+      <div class="dialogue-copy"><strong id="speaker">Rafi</strong><p id="dialogueText"></p><span class="continue-hint">Toque ou pressione Enter</span></div>
+    </div>
+    <div id="toast" class="toast hidden" aria-live="polite"></div>
+    <div id="touchControls" class="touch hidden" aria-label="Controles de toque">
+      <div class="dpad"><button data-key="up">▲</button><div><button data-key="left">◀</button><button data-key="down">▼</button><button data-key="right">▶</button></div></div>
+      <button id="interactTouch" class="interact">E</button>
+    </div>
+
+    <section id="minigame" aria-hidden="true">
+      <div class="mg-panel" role="dialog" aria-modal="true" aria-labelledby="minigameTitle">
+        <div class="mg-head"><div><h2 id="minigameTitle">Minijogo</h2><p id="minigameHelp"></p></div><button id="minigameClose" class="mg-close" aria-label="Fechar">✕</button></div>
+        <div id="minigameStatus" class="mg-status"></div>
+        <div id="minigameStage" class="mg-stage"></div>
+      </div>
+    </section>
+  </main>
+  <noscript>Este jogo precisa de JavaScript ativado.</noscript>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/expansion/bootstrap.js"></script>
+</body>
+</html>

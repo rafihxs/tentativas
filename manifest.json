@@ -1,0 +1,16 @@
+{
+  "name": "Além dos Dias Difíceis",
+  "short_name": "Além dos Dias",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#111326",
+  "theme_color": "#171a2f",
+  "icons": [
+    {
+      "src": "assets/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
